@@ -40,23 +40,23 @@ ALGORITHM_OPTIONS: list[tuple[str, Callable[[], object]]] = [
 
 def _make_buttons(width: int, height: int) -> dict[str, Button]:
     center_x = width // 2
-    top = 400
-    button_w = 360
-    button_h = 50
+    top = int(height * 0.46)
+    button_w = int(width * 0.45)
+    button_h = int(height * 0.06)
     left = center_x - button_w // 2
     return {
         "next_map": Button(pygame.Rect(left, top-5, button_w, button_h), "Next map >", (52, 74, 116), (74, 96, 144)),
-        "run_selected": Button(pygame.Rect(left, top + 154, button_w, button_h), "Run selected", (84, 74, 126), (104, 92, 158)),
-        "manual": Button(pygame.Rect(left, top + 222, button_w, button_h), "Manual", (45, 120, 80), (58, 150, 100)),
-        "quit": Button(pygame.Rect(left, top + 290, button_w, button_h), "Quit", (150, 70, 70), (180, 88, 88)),
+        "run_selected": Button(pygame.Rect(left, top + int(height * 0.18), button_w, button_h), "Run selected", (84, 74, 126), (104, 92, 158)),
+        "manual": Button(pygame.Rect(left, top + int(height * 0.26), button_w, button_h), "Manual", (45, 120, 80), (58, 150, 100)),
+        "quit": Button(pygame.Rect(left, top + int(height * 0.34), button_w, button_h), "Quit", (150, 70, 70), (180, 88, 88)),
     }
 
 
 def _make_algorithm_dropdown(width: int, height: int) -> Dropdown:
     center_x = width // 2
-    top = 486
-    button_w = 360
-    button_h = 50
+    top = int(height * 0.56)
+    button_w = int(width * 0.45)
+    button_h = int(height * 0.06)
     left = center_x - button_w // 2
     return Dropdown(
         rect=pygame.Rect(left, top, button_w, button_h),

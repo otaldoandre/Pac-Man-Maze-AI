@@ -450,7 +450,7 @@ class MenuRenderer:
         dimmer.fill((5, 8, 22, 0))
         self.screen.blit(dimmer, (0, 0))
 
-        panel = pygame.Rect(width // 2 - 300, 320, 600, 450)
+        panel = pygame.Rect(width // 2 - int(width * 0.375), int(height * 0.37), int(width * 0.75), int(height * 0.52))
         overlay = pygame.Surface((panel.width, panel.height), pygame.SRCALPHA)
         overlay.fill((8, 12, 30, 138))
         self.screen.blit(overlay, panel.topleft)

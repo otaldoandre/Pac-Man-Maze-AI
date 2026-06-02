@@ -19,8 +19,8 @@ class MazeConfig:
 
 @dataclass(slots=True)
 class RenderConfig:
-    window_width: int = 1280
-    window_height: int = 860
+    window_width: int = 800
+    window_height: int = 600
     fps: int = 60
     board_margin: int = 6
     board_gap: int = 6
